@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "dawnnametag",
+	"version": "${version}",
+	"name": "Dawn Nametag Editor",
+	"description": "Restyle the Dawn nametag icon with gradients, rainbow, stripes, pulse and shimmer. Animations work live. Configure in Mod Menu.",
+	"authors": ["you"],
+	"license": "CC0-1.0",
+	"icon": "assets/dawnnametag/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.dawnnametag.DawnNametagMod"],
+		"modmenu": ["com.dawnnametag.ModMenuIntegration"]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": { "modmenu": "*", "dawn": "*" }
+}
